@@ -57,4 +57,4 @@ vpc_id, ec2_instance_id, elastic_ip, application_url, s3_bucket_name
 
 ## Application URL
 
-http://http://44.208.44.32/
+http://44.208.44.32/
